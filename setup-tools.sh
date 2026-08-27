@@ -30,7 +30,7 @@ echo "Sistema detectado: $NAME ($OS_ID)"
 if [[ "$OS_ID" =~ ^(almalinux|rocky|rhel|centos|fedora)$ ]] || [[ "$OS_ID_LIKE" =~ (rhel|fedora) ]]; then
     echo "==> [Familia RHEL] Instalando dependencias con DNF..."
     sudo dnf install -y epel-release curl tar
-    sudo dnf install -y bat ripgrep
+    sudo dnf install -y bat ripgrep make
 
     # Intentar instalar eza vía DNF; si no está en EPEL, descargar binario oficial
     if ! sudo dnf install -y eza 2>/dev/null; then
@@ -57,12 +57,12 @@ elif [[ "$OS_ID" == "macos" ]]; then
     fi
 
     brew update
-    brew install bat ripgrep eza
+    brew install bat ripgrep eza make
 
 elif [[ "$OS_ID" =~ ^(debian|ubuntu)$ ]] || [[ "$OS_ID_LIKE" =~ (debian|ubuntu) ]]; then
     echo "==> [Familia Debian] Instalando dependencias con APT..."
     sudo apt update
-    sudo apt install -y bat ripgrep gpg curl tar
+    sudo apt install -y bat ripgrep gpg curl tar make
 
     # En Debian/Ubuntu el binario de bat se llama batcat por colisión de nombres
     if command -v batcat &>/dev/null && ! command -v bat &>/dev/null; then

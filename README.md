@@ -13,6 +13,7 @@ Instala y configura herramientas de terminal:
 - **[bat](https://github.com/sharkdp/bat)** — reemplazo de `cat` con resaltado de sintaxis.
 - **[ripgrep](https://github.com/BurntSushi/ripgrep)** — búsqueda de texto rápida.
 - **[eza](https://github.com/eza-community/eza)** — reemplazo moderno de `ls` con iconos y colores.
+- **make** — utilidad de construcción (build).
 
 Agrega los siguientes aliases a `~/.bashrc` (y `~/.zshrc` si existe):
 
