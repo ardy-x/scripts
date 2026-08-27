@@ -4,6 +4,10 @@ Scripts de instalación de entorno para **Linux** (familias RHEL y Debian/Ubuntu
 
 ## `setup-tools.sh`
 
+```bash
+curl -fsSL https://raw.githubusercontent.com/ardy-x/scripts/main/setup-tools.sh | bash
+```
+
 Instala y configura herramientas de terminal:
 
 - **[bat](https://github.com/sharkdp/bat)** — reemplazo de `cat` con resaltado de sintaxis.
@@ -20,7 +24,17 @@ alias la="eza -a --icons --group-directories-first"
 alias tree='eza --tree --level=2 --icons --group-directories-first --ignore-glob="node_modules|.git|.next|dist"'
 ```
 
+Tras ejecutarlo, recarga tu shell:
+
+```bash
+source ~/.bashrc   # o source ~/.zshrc en macOS
+```
+
 ## `setup-workstation.sh`
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ardy-x/scripts/main/setup-workstation.sh | bash
+```
 
 Instala aplicaciones de escritorio mediante un menú interactivo (selecciona una o varias opciones):
 
@@ -31,22 +45,6 @@ Instala aplicaciones de escritorio mediante un menú interactivo (selecciona una
 5. **Bitwarden**
 6. **LocalSend**
 7. Instalar todas
-
-## Instalación
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/ardy-x/scripts/main/setup-tools.sh | bash
-```
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/ardy-x/scripts/main/setup-workstation.sh | bash
-```
-
-Tras `setup-tools.sh`, recarga tu shell:
-
-```bash
-source ~/.bashrc   # o source ~/.zshrc en macOS
-```
 
 ## Notas por sistema
 
